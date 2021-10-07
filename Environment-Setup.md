@@ -26,7 +26,7 @@ Angular is a platform for developing web pages with HTML, CSS, and Javascript. J
 
 To install Angular, install [Node.js](https://nodejs.org/en/download/). I mentioned previously that Web Browsers have Javascript interpreters built into them. You can think of Node.js as a standalone Javascript interpreter. If you complete the standard install of Node.js, it will also install the Angular CLI (don't uncheck this option). This is all you need to do to install Angular.
 
-To test if the installation was successful, you should be able to run the command ```node -v```, ```npm --version```, and ``ng --version``` on your command line. ```ng``` is the command to access the Angular CLI, which you will occasionally use when developing the frontend.
+To test if the installation was successful, you should be able to run the command ```node -v```, ```npm --version```, and ```ng --version``` on your command line. ```ng``` is the command to access the Angular CLI, which you will occasionally use when developing the frontend.
 
 
 # Docker
