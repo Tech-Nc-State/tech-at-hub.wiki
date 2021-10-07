@@ -8,6 +8,8 @@ The following technologies are needed to develop on Tech@Hub
 This is the cross platform software needed to develop C# applications with .NET Core. You can install it [here](https://dotnet.microsoft.com/download/dotnet/5.0). Download the SDK. This is for .NET 5, but we will probably transition to .NET 6 when it releases this November.
 The installation should be straightforward. It will give you access to the ```dotnet``` command on your terminal. This command will be useful if you choose not to use Visual Studio for development.
 
+FOR MAC: ```brew install --cask dotnet```
+
 For those coming from Java, the .NET SDK is similar to the JDK you had to install at the start of 116/216.
 
 ### Visual Studio
