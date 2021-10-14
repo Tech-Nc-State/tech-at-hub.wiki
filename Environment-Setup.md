@@ -42,6 +42,8 @@ To install Docker on Windows, you must first install WSL 2 (Windows Subsystem fo
 
 To install WSL 2, follow the instructions in [this article](https://docs.microsoft.com/en-us/windows/wsl/install). Next, open the Microsoft Store app on your PC, and search for a Linux distribution. I recommend Ubuntu. This will install an 'Ubuntu' app on your computer. The first time you open it, it will ask you to create a username and password for your Linux subsystem. The password doesn't need to be hard to guess, but MAKE SURE YOU REMEMBER IT!
 
+For upgrading existing WSL 1 Installations to WSL2, follow the instructions [here](https://www.notion.so/techatncsu/WSL-Windows-Subsystem-for-Linux-25761dde1d0340ba8b872a597f9da35d#86bd9ca45d2040d18880aa00e04b4eb9)
+
 Now you should be able to install [Docker Desktop](https://docs.docker.com/desktop/windows/install/) for Windows. Docker Desktop is a nice GUI application that lets you easily interact with all the containers on your machine. All these features are available on the command line if you prefer that though.
 
 If you are able to launch Docker Desktop, your installation of Docker should be complete.
