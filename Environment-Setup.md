@@ -28,6 +28,8 @@ To install Angular, install [Node.js](https://nodejs.org/en/download/). I mentio
 
 To test if the installation was successful, you should be able to run the command ```node -v```, ```npm --version```, and ```ng --version``` on your command line. ```ng``` is the command to access the Angular CLI, which you will occasionally use when developing the frontend.
 
+If the ```ng``` command does not work after doing this, try ```npm install -g @angular/cli```
+
 
 # Docker
 Docker is the software that runs containers, sometimes referred to as "Docker containers". Containers are basically Virtual Machines. Docker is an essential tool that every CS student should be able to use. Every component of our app has a Dockerfile so that it may be run in Docker. Keyword there is "may". You can still run the app on your computer without Docker (provided you have installed everything else on here), but Docker provides a way to easily launch the app on any machine, even if the dependencies are not installed.
