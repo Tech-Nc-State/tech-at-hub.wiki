@@ -159,3 +159,44 @@ Returns
 401 - Unauthorized
 201 - Created
 ```
+
+## RepositoryController
+
+```
+POST /repositories
+{
+  // TODO
+  "repoName": "string",
+  // TODO: is username sent as a form body element or is it gathered from authentication?
+}
+
+Authorized - Yes
+Description - Creates a new repository on the server.
+
+Returns
+----------------------
+200 - Ok
+{
+  "repoName": "string" // TODO: Check that this actually returns this.
+}
+
+404 - Not Found
+401 - Unauthorized
+```
+
+```
+GET /respositories/{repoName}/branches/
+
+Authorized - Yes (if private)
+Description - Gets all the branches for the selected repository.
+
+Returns
+----------------------
+200 - Ok
+{
+  // TODO
+}
+
+404 - Not Found
+401 - Unauthorized
+```
