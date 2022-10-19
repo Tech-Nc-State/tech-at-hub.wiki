@@ -95,7 +95,7 @@ Returns
 ```
 
 ```
-PUT /user/change
+PUT /user
 Authorization: Bearer <token>
 {
   "userName": "string",
