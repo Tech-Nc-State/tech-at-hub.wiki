@@ -161,14 +161,15 @@ Returns
 ```
 
 ## RepositoryController
+Be warned that the documentation from here on is Work in Progress.
+
+Status: The POST is accurate.
+Note that the endpointer will start with `/respository` instead of `/repositories`
 
 ```
 POST /repositories
-{
-  // TODO
-  "repoName": "string",
-  // TODO: is username sent as a form body element or is it gathered from authentication?
-}
+Authorization: Bearer <token>
+"string"
 
 Authorized - Yes
 Description - Creates a new repository on the server.
@@ -176,9 +177,7 @@ Description - Creates a new repository on the server.
 Returns
 ----------------------
 200 - Ok
-{
-  "repoName": "string" // TODO: Check that this actually returns this.
-}
+<empty object>
 
 404 - Not Found
 401 - Unauthorized
@@ -186,6 +185,7 @@ Returns
 
 ```
 GET /respositories/{repoName}/branches/
+Authorization: Bearer <token>
 
 Authorized - Yes (if private)
 Description - Gets all the branches for the selected repository.
