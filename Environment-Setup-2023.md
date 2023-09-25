@@ -1,4 +1,4 @@
-⚠️ WIP - This is still being updates as of 9/25
+# ⚠️ WIP - This is still being updates as of 9/25
 
 The following technologies are needed to develop on Tech@Hub
 1. .NET 6 SDK
