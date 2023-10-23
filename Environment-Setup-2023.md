@@ -99,7 +99,7 @@ The contents should be as described. Copy this into a file called `developersecr
 ⚠️ Note: The above "Environment" configuration is based on Windows. These locations won't be the same for Linux/Mac.
 
 - ```JWT:SecretKey``` - Can be any string of at least 16 characters
-- ```Environment:GitPath``` - Path to your Git binary projects
+- ```Environment:GitPath``` - Path to your Git binary projects (installed earlier!)
 - ```Environment:BinPath``` - Path to your platform common executables
 - ```Environment:DefaultWorkingDirectory``` - Path to your root ```tech_at_hub``` folder
 
