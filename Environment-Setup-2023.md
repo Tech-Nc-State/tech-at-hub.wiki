@@ -30,7 +30,7 @@ If you don't want to use Visual Studio, you should be able to use [VS Code](http
 
 VS Code will also be useful for editing in React.
 
-I wouldn't recommend using any other IDE than these two.
+IntelliJ also works.
 
 
 # React & Front-End Setup
