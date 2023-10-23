@@ -1,8 +1,12 @@
+# :x: WARNING: This documentation is **OUTDATED**.
+Please see the [updated developer setup guide](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Environment-Setup-2023)
+
+# Former Guide
 The following technologies are needed to develop on Tech@Hub
 1. .NET 5 SDK
 2. Angular
 3. Docker (and for Windows, by extension, WSL2)
-4. MySQL
+4. MySQL~
 
 # .NET 5 SDK
 This is the cross platform software needed to develop C# applications with .NET Core. You can install it [here](https://dotnet.microsoft.com/download/dotnet/5.0). Download the SDK. This is for .NET 5, but we will probably transition to .NET 6 when it releases this November.
