@@ -1,10 +1,18 @@
 Documentation Last Updated: 10/23/23
 # Developer Setup
 The following technologies are needed to develop on Tech@Hub
-1. .NET 6 SDK
-2. React
-3. Docker (and for Windows, by extension, WSL2)
-4. MySQL
+1. Git 
+2. .NET 6 SDK
+3. React
+4. Docker (and for Windows, by extension, WSL2)
+5. MySQL
+
+# Git
+Follow [this guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) to install Git!
+
+For Windows users, you can also use a shortcut link [here](https://gitforwindows.org/). Either installation path will work.
+
+For windows users, the default values for everything should be fine; there should be no extra configuration required. Just run the installation as is!
 
 # .NET 6 SDK
 This is the cross platform software needed to develop C# applications with .NET Core. You can install it [here](https://dotnet.microsoft.com/download/dotnet/6.0). Download the SDK. This is for .NET 6.
@@ -60,3 +68,54 @@ If you are able to launch Docker Desktop, your installation of Docker should be 
 
 # MySQL
 MySQL is a type of SQL database that we will be using for this project. First, you will want to download the [MySQL Installer](https://dev.mysql.com/downloads/installer/). The installer is a program that you install the rest of MySQL from. After running the installer, you should be presented with a list of items you can install. You will need to install the ```MySQL Server```, ```MySQL Workbench```, and the ```.NET Connector``` (at a minimum). The ```MySQL Server``` is the underlying database service. ```MySQL Workbench``` is a GUI tool that lets you easily interact with your databases. The connector allows our C# code to interact with MySQL.
+
+⚠️ Remember the password you set for the DB! You'll need it!
+
+# Full Stack Test
+To see everything working together, run this section!
+
+### Developer Secrets / Configuration
+Before running the whole project together, you'll need a `developersecrets.json` in the `\Tech@HubAPI\Tech@HubAPI\` folder.
+
+The contents should be as described. Copy this into a file called `developersecrets.json`, replacing certain things with your own information. DO NOT PUSH THIS TO GITHUB
+
+```json
+{
+    "ConnectionStrings": {
+        "MySqlDatabase": "server=localhost; port=3306; uid=root; password=YOUR_DATABASE_PASSWORD; database=tech-at-hub;"
+    },
+    "JWT": {
+        "SecretKey": "blahblahblahblah"
+    },
+    "Environment": {
+        "Platform": "Windows",
+        "GitPath": "C:\\Program Files\\Git\\bin\\",
+        "BinPath": "C:\\Program Files\\Git\\usr\\bin\\",
+        "DefaultWorkingDirectory": "C:\\Users\\YOUR_WINDOWS_USERNAME\\Documents\\NCSU\\tech-at-hub\\"
+    }
+}
+```
+
+⚠️ Note: The above "Environment" configuration is based on Windows. These locations won't be the same for Linux/Mac.
+
+- ```JWT:SecretKey``` - Can be any string of at least 16 characters
+- ```Environment:GitPath``` - Path to your Git binary projects
+- ```Environment:BinPath``` - Path to your platform common executables
+- ```Environment:DefaultWorkingDirectory``` - Path to your root ```tech_at_hub``` folder
+
+
+
+### Front End
+To run the frontend, navigate to the `/frontend/` folder through a command line and run `npm run dev`.
+
+### Back End
+To run the backend, open `\Tech@HubAPI\Tech@HubAPI.sln` in Visual Studio. At the top, click the green start button next to "Tech_HubAPI".
+![image](https://github.com/Tech-Nc-State/tech-at-hub/assets/43428231/8763f194-aba4-43e0-8cbb-ccb6c04c6156)
+
+If this launches correctly, you should see the following API screen open up in a new browser window.
+![image](https://github.com/Tech-Nc-State/tech-at-hub/assets/43428231/80b317f0-2c59-473d-a3b7-608894091bb3)
+This Swagger page documents all of our available endpoints.
+
+To run Unit Tests, go to the top bar and click **Test > Run All Tests**. These *should* all be passing, if you're on `main` branch.
+
+
