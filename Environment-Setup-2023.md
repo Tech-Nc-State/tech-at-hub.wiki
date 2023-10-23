@@ -1,5 +1,5 @@
-# ⚠️ WIP - This is still being updates as of 9/25
-
+Documentation Last Updated: 10/23/23
+# Developer Setup
 The following technologies are needed to develop on Tech@Hub
 1. .NET 6 SDK
 2. React
@@ -15,23 +15,31 @@ FOR MAC: ```brew install --cask dotnet```
 For those coming from Java, the .NET SDK is similar to the JDK you had to install at the start of 116/216.
 
 ### Visual Studio
-I recommend using [Visual Studio](https://visualstudio.microsoft.com/downloads/) when developing the backend. It is available on Windows and Mac. Sadly, Visual Studio for Mac is not as "good" as on Windows (so I've heard), but it should suffice. Feel free to install the 2022 preview version if you want, I've noticed it runs a bit faster than 2019.
+I recommend using [Visual Studio](https://visualstudio.microsoft.com/downloads/) when developing the backend. It is available on Windows and Mac. Sadly, Visual Studio for Mac is not as "good" as on Windows (so I've heard), but it should suffice. To support .NET 6, get the 2022 Community Edition.
 
 ### VS Code
-If you don't want to use Visual Studio, you should be able to use VS code. I've never done this, but it should be possible. You will need to make use of the ```dotnet``` command to build/run/test the backend.
+If you don't want to use Visual Studio, you should be able to use [VS Code](https://code.visualstudio.com/download). I've never done this, but it should be possible. You will need to make use of the ```dotnet``` command to build/run/test the backend.
+
+VS Code will also be useful for editing in React.
 
 I wouldn't recommend using any other IDE than these two.
 
 
-# Angular
-Angular is a platform for developing web pages with HTML, CSS, and Javascript. Javascript is the the language of the Web Browser. Web Browsers have Javascript interpreters built into them, which is how the JS code runs. Angular actually uses Typescript, which is then compiled to Javascript. Typescript is pretty similar to Java and shouldn't be too hard to pick up.
+# React & Front-End Setup
+React is a frontend library for developing websites with HTML, CSS, and Javascript. Javascript is the the language of the Web Browser. Web Browsers have Javascript interpreters built into them, which is how the JS code runs. React allows for pieces of our website to be developed as reusable components, streamlining development and allowing for code reuse.
 
-To install Angular, install [Node.js](https://nodejs.org/en/download/). I mentioned previously that Web Browsers have Javascript interpreters built into them. You can think of Node.js as a standalone Javascript interpreter. If you complete the standard install of Node.js, it will also install the Angular CLI (don't uncheck this option). This is all you need to do to install Angular.
+To install React, install [Node.js](https://nodejs.org/en/download/). What is Node? Well, if Web Browsers have Javascript interpreters built into them, you can think of Node.js as a standalone Javascript interpreter. Installing version 18 is enough, but ideally any version afterward should be good too.
 
-To test if the installation was successful, you should be able to run the command ```node -v```, ```npm --version```, and ```ng --version``` on your command line. ```ng``` is the command to access the Angular CLI, which you will occasionally use when developing the frontend.
+To test if the Node installation was successful, you should be able to run the command ```node -v```, ```npm --version``` on your command line. 
 
-If the ```ng``` command does not work after doing this, try ```npm install -g @angular/cli```
+React is not installed standalone; instead, it is installed as a package of our project. To get it set up locally, navigate to your `/frontend/` folder of the project, open a command prompt, and run `npm install`. Since React is already part of our project dependencies (listed in `package.json`), it will be installed automatically. You can verify this with `npm list`. React should be listed.
 
+To run the frontend code, run `npm run dev`. This will run a development server that you can use to edit the frontend. The development server is **hot-reloadable**, meaning that any change saved locally will immediately be visible on the frontend. 
+
+Below is an example of what the frontend looks like, if everything loads properly.
+![image](https://github.com/Tech-Nc-State/tech-at-hub/assets/43428231/d01c6d44-4f1d-4e59-aa8e-40ccd45d09c6)
+
+It's reccomended to use [**VS Code**](https://code.visualstudio.com/download) to edit the frontend.
 
 # Docker
 Docker is the software that runs containers, sometimes referred to as "Docker containers". Containers are basically Virtual Machines. Docker is an essential tool that every CS student should be able to use. Every component of our app has a Dockerfile so that it may be run in Docker. Keyword there is "may". You can still run the app on your computer without Docker (provided you have installed everything else on here), but Docker provides a way to easily launch the app on any machine, even if the dependencies are not installed.
