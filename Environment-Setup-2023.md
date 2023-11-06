@@ -44,6 +44,8 @@ React is not installed standalone; instead, it is installed as a package of our 
 
 To run the frontend code, run `npm run dev`. This will run a development server that you can use to edit the frontend. The development server is **hot-reloadable**, meaning that any change saved locally will immediately be visible on the frontend. 
 
+Go to http://localhost:3000 to ensure it's working.
+
 Below is an example of what the frontend looks like, if everything loads properly.
 ![image](https://github.com/Tech-Nc-State/tech-at-hub/assets/43428231/d01c6d44-4f1d-4e59-aa8e-40ccd45d09c6)
 
