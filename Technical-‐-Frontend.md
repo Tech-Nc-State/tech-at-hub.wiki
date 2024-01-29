@@ -10,7 +10,7 @@ Provides bare-bone components.
 * **CSS**          
 Utilizes MaterialUI to provide styling.
 * **TypeScript**    
-Utilizes static typing, allowing for cleaner code quality and easier future scalability.
+Utilizes static typing, allowing for cleaner code quality and future scalability.
 
 ### Styling Framework
 * **MaterialUI**     
