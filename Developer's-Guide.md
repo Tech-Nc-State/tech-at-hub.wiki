@@ -1,10 +1,10 @@
 # Working with Tech@hub project
 
 1. [Pull Down the project/clone for the first time](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Developer's-Guide#pull-down-the-projectclone-for-the-first-time)
-2. Create a branch
-3. Push changes to the created branch
-4. Create a Pull request
-6. Merge!!
+2. [Create a branch](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Developer's-Guide#create-a-branch)
+3. [Push changes to the created branch](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Developer's-Guide#push-changes)
+4. [Create a Pull request](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Developer's-Guide#create-a-pull-request)
+6. [Merge!!](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Developer's-Guide#merge)
 
 ## Pull down the project/clone for the first time
 Before starting to contribute, first, make sure the project is cloned.  
