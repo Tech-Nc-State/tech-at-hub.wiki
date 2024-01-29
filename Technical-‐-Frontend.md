@@ -1,10 +1,10 @@
 # Technology Structure
 
-Main Framework
+### Main Framework
 React.js
 
-Primary Coding Language
+### Primary Coding Language
 TypeScript
 
-Styling Framework
+### Styling Framework
 MaterialUI
