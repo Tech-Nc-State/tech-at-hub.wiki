@@ -30,7 +30,7 @@ Contains baseline style carried throughout the project.
 Contains React files related to the design and interface of different views available.
 
 ### Components
-Contains React components that can be used to support the functionality provided in Views.
+Contains React components that can be used to support the functionality provided in App and Views.
 
 ### Services
 Contains the user and global services files and features.
