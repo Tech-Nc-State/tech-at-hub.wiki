@@ -5,8 +5,11 @@ React.js
 
 ### Languages
 * HTML
+> Provides bare-bone components.
 * CSS
+> Utilizing MaterialUI to provide styling.
 * TypeScript
+> Utilizes static typing, allowing for cleaner code quality and easier future scalability.
 
 ### Styling Framework
 MaterialUI
