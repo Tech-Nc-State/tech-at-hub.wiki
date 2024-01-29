@@ -1,19 +1,19 @@
 # Technology Structure
 
 ### Main Framework
-* React.js   
+* **React.js **  
 Serves as the frontend foundation with the ability to create and reuse components to speed up development.
 
 ### Languages
-* HTML     
+* **HTML **    
 Provides bare-bone components.
-* CSS          
+* **CSS**          
 Utilizing MaterialUI to provide styling.
-* TypeScript    
+* **TypeScript**    
 Utilizes static typing, allowing for cleaner code quality and easier future scalability.
 
 ### Styling Framework
-MaterialUI
+**MaterialUI**
 
 ***
 
