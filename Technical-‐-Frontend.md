@@ -13,6 +13,12 @@ MaterialUI
 
 # File Structure
 
+### Main
+Renders root document and acts as a home directory to the available views.
+
+### App
+Contains baseline style carried throughout the website.
+
 ### Views
 Contains React files related to the design and interface of different views available.
 
@@ -20,4 +26,4 @@ Contains React files related to the design and interface of different views avai
 Contains React components that can be used to support the functionality provided in Views.
 
 ### Services
-Contains the User and Global Services files and features
+Contains the user and global services files and features.
