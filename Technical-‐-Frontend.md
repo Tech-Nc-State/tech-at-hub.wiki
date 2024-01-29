@@ -17,7 +17,7 @@ MaterialUI
 Renders root document and acts as a home directory to the available views.
 
 ### App
-Contains baseline style carried throughout the website.
+Contains baseline style carried throughout the project.
 
 ### Views
 Contains React files related to the design and interface of different views available.
@@ -27,3 +27,6 @@ Contains React components that can be used to support the functionality provided
 
 ### Services
 Contains the user and global services files and features.
+
+### Assets
+Contains image and logo assets used throughout the project.
