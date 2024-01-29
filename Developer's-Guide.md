@@ -1,6 +1,6 @@
 # Working with Tech@hub project
 
-1. Pull down the project/clone for the first time
+1. [Pull Down the project/clone for the first time](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Developer's-Guide#pull-down-the-projectclone-for-the-first-time)
 2. Create a branch
 3. Push changes to the created branch
 4. Create a Pull request
