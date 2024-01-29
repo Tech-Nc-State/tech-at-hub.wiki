@@ -2,18 +2,19 @@
 
 ### Main Framework
 * **React.js**  
-   Serves as the foundation, able to create and reuse components to speed up development.
+Serves as the foundation, able to create and reuse components to speed up development.
 
 ### Languages
 * **HTML**    
-   Provides bare-bone components.
+Provides bare-bone components.
 * **CSS**          
-   Utilizing MaterialUI to provide styling.
+Utilizing MaterialUI to provide styling.
 * **TypeScript**    
-   Utilizes static typing, allowing for cleaner code quality and easier future scalability.
+Utilizes static typing, allowing for cleaner code quality and easier future scalability.
 
 ### Styling Framework
-**MaterialUI**
+* **MaterialUI**
+Provides premium stylized components with customization to enhance styling.
 
 ***
 
