@@ -4,7 +4,6 @@
 2. Create a branch
 3. Push changes to the created branch
 4. Create a Pull request
-5. Get approval for changes in the pull request
 6. Merge!!
 
 ## Pull down the project/clone for the first time
