@@ -3,7 +3,9 @@
 ### Main Framework
 React.js
 
-### Primary Coding Language
+### Languages
+HTML
+CSS
 TypeScript
 
 ### Styling Framework
