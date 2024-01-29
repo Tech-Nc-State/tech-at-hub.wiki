@@ -1,7 +1,7 @@
 # Technology Structure
 * Main Framework
-React
+> React
 * Primary Language
-TypeScript
+> TypeScript
 * Styling Framework
-Material UI
+> Material UI
