@@ -4,7 +4,7 @@
 React.js
 
 ### Languages
-* HTML
+* HTML     
 Provides bare-bone components.
 * CSS          
 Utilizing MaterialUI to provide styling.
