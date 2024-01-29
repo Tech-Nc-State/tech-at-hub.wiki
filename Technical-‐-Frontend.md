@@ -8,7 +8,7 @@ Serves as the foundation, able to create and reuse components to speed up develo
 * **HTML**    
 Provides bare-bone components.
 * **CSS**          
-Utilizing MaterialUI to provide styling.
+Utilizes MaterialUI to provide styling.
 * **TypeScript**    
 Utilizes static typing, allowing for cleaner code quality and easier future scalability.
 
