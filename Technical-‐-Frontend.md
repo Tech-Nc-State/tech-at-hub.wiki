@@ -5,7 +5,7 @@
 Serves as the frontend foundation with the ability to create and reuse components to speed up development.
 
 ### Languages
-* **HTML **    
+* **HTML**    
 Provides bare-bone components.
 * **CSS**          
 Utilizing MaterialUI to provide styling.
