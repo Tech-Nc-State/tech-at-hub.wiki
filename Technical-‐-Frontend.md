@@ -13,7 +13,7 @@ Utilizing MaterialUI to provide styling.
 Utilizes static typing, allowing for cleaner code quality and easier future scalability.
 
 ### Styling Framework
-* **MaterialUI**
+* **MaterialUI**     
 Provides premium stylized components with customization to enhance styling.
 
 ***
