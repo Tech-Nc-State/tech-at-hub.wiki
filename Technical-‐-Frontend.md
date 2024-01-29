@@ -4,9 +4,9 @@
 React.js
 
 ### Languages
-HTML
-CSS
-TypeScript
+* HTML
+* CSS
+* TypeScript
 
 ### Styling Framework
 MaterialUI
