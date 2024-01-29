@@ -34,8 +34,8 @@ Common Workflow for how git works!
 ## Create a Pull Request  
 It is time to merge your code into the main branch so that it is part of the production codebase that is visible externally to other users of the service. Before conducting a pull request, test your changes thoroughly to ensure no tests are failing and the previous working code still works. 
   - In GitHub, in the Tech@Hub repo, there is a tab for ```Pull Requests```
-  - In the ```Pull Requests `` tab, click on ```New Pull Request``` and select the branches you want to merge into. The first branch in the top left is the branch to merge into and the second branch should be your branch with changes. 
-  - Fix any merge conflicts that might have occurred. This can be done by clicking the ```merge conflicts `` button if there are any and editing code so that conflicts (overlaps in code) are gone. 
+  - In the ```Pull Requests``` tab, click on ```New Pull Request``` and select the branches you want to merge into. The first branch in the top left is the branch to merge into and the second branch should be your branch with changes. 
+  - Fix any merge conflicts that might have occurred. This can be done by clicking the ```merge conflicts``` button if there are any and editing code so that conflicts (overlaps in code) are gone. 
     - The ```>>>``` arrow indicates code that you are trying to merge and ```<<<``` indicates code that is overlapping with what you are trying to merge. Edit the code to fix the issue and keep elements that are needed.
   - GitHub will not let you merge your branch until you get approval from team members. Get one other member with appropriate access rights to review your code.
   - Once your code has been approved get ready to merge.
