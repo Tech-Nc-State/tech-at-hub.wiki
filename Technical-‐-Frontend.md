@@ -2,7 +2,7 @@
 
 ### Main Framework
 * **React.js**  
-Serves as the frontend foundation with the ability to create and reuse components to speed up development.
+Serves as the foundation, able to create and reuse components to speed up development.
 
 ### Languages
 * **HTML**    
