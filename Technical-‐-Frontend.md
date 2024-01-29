@@ -1,7 +1,7 @@
 # Technology Structure
 
 ### Main Framework
-* **React.js **  
+* **React.js**  
 Serves as the frontend foundation with the ability to create and reuse components to speed up development.
 
 ### Languages
