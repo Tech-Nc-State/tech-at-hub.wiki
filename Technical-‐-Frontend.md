@@ -11,7 +11,7 @@ MaterialUI
 
 ***
 
-# Frontend File Structure
+# File Structure
 
 ### Views
 Contains React files related to the design and interface of different views available.
