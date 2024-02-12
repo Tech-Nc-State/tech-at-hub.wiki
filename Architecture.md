@@ -1,5 +1,3 @@
-⚠️ TODO - Docker
-
 # System Architecture
 This wiki page describes the architecture of Tech@Hub, detailing what all of the components are, what they do, why they were chosen, and how everything works together. Additionally, you can find details on how everything works together when run in a Docker container.
 
@@ -9,7 +7,11 @@ A [system architecture](https://en.wikipedia.org/wiki/Computer_architecture) is 
 ## Our Architecture
 Below is a diagram of our system's architecture at a high level.
 
-[image]
+![Tech@ Arch(1)](https://github.com/Tech-Nc-State/tech-at-hub/assets/43428231/afb2cc03-9dd9-438f-bb9f-1546c1504916)
+
+Note that while this diagram shows everything running on one machine, the same interactions into Docker are true for any machine interacting with it.
+
+Any arrow passing through nginx is being properly routed to the right server internally. No server other than nginx is exposed to the outside.
 
 # Tech Stack
 ## Backend
@@ -18,6 +20,7 @@ Our backend is comprised of the following technologies:
 * C#
 * Docker
 * Git Server
+* nginx
 * MySQL
 * Swagger
 
@@ -31,6 +34,12 @@ C# (pronounced C-Sharp) is a programming language developed by Microsoft that is
 Docker is a containerization software, but what does that mean? As a software, Docker lets each component of our application run in its own little virtual machine (VM). This let's each component think that it runs in its own little computer, and is networking with the other components, all while everything is really running on the same machine. 
 
 The main advantage to using Docker is for quicker, painless deployment. As you may see from our [Environment Setup](https://github.com/Tech-Nc-State/tech-at-hub/wiki/Environment-Setup-2023), there are a lot of pieces that must work together to make a project like this work. Docker simplifies this by running these VMs (known as "containers") in a predictable environment. This helps us run Tech@Hub no matter what OS the host machine is actually running!
+
+### Git Server
+On the backend, we run a separate Git Server that actually handles the Git commands. This lets you use Tech@ Hub as any other Git host from the command line! The frontend works as a fancy wrapper to visualize it, in conjunction with our backend.
+
+### nginx
+nginx (pronounced engine-X) is a web server. It acts as a wrapper for both our frontend and backend to make it seem like both are coming from the same place when viewed externally (i.e., from within the Docker containers). It's also what's responsible for serving the webpages and routing the API requests to the correct servers within the containers.
 
 ### MySQL
 MySQL is a simple database management system (DBMS) that allows data to be stored and retrieved in a standard, programatic manner. We use MySQL to store metadata about our users, repositories, and other persistent data. Anything stored in here will stick around if the server is restarted, which we want!
@@ -72,3 +81,5 @@ TypeScript (TS) is a special flavor of JavaScript that enforces types. This help
 
 #### But wait, what's a JavaScript?
 JavaScript is the programming language of the Web. Any website that has any interactivity almost always uses JavaScript (also known as JS). TypeScript code eventually compiles down into JavaScript to be ran by the browser.
+
+
