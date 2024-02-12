@@ -3,6 +3,7 @@ Tech-At-Hub uses "SwaggerUI," a tool that provides interactive API documentation
 
 ## Authorizing
 Some API calls require authorization. To authorize, first create a local user. This can be done by navigating to the ["POST /User" endpoint](#UserController) and filling in the required fields appropriately. If you have previously created a local user and remember the login credentials, you do not need to create a new one. To authorize yourself, obtain an authorization token from the ["POST /Auth/login" endpoint](#AuthController). Enter the username and password of the local user, and the response body will provide a valid authorization token. Copy this token. Then, go to the top right of the webpage and click the green "Authorize" button (it should display an open lock if you are not already authorized).
+
 ![image](https://github.com/Tech-Nc-State/tech-at-hub/assets/65315271/ce9907f0-bcc1-4436-87ad-5cc127491261)
 
 In the popup window, type "Bearer," followed by a space, and then paste your authorization token. Click "Authorize" to complete the process.
