@@ -6,6 +6,11 @@ This wiki page describes the architecture of Tech@Hub, detailing what all of the
 ## What is System Architecture?
 A [system architecture](https://en.wikipedia.org/wiki/Computer_architecture) is the fundamental layout of how a system is designed. This includes how the overall systems work together in our project, and includes our [technology stack](https://www.g2.com/articles/what-is-a-tech-stack), which include the specific libraries, frameworks, and languages we use for our project.
 
+## Our Architecture
+Below is a diagram of our system's architecture at a high level.
+
+[image]
+
 # Tech Stack
 ## Backend
 Our backend is comprised of the following technologies:
